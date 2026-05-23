@@ -1,155 +1,108 @@
-# Segment Strategist (Prototype)
+# Segment Strategist MISO
 
-A polished, agentic customer segmentation prototype built with **Next.js + TypeScript + Tailwind CSS**.
+**Turn customer data into a beautiful, executive-readable segmentation system.**
 
-This product demonstrates a full operator workflow:
+Segment Strategist MISO is a polished AI-native customer intelligence prototype that transforms customer segmentation into useful strategy, visual structure, and action-ready business recommendations.
 
-1. **Analysis Agent** — Understands data, infers schema, scores confidence, and sets assumptions.
-2. **Grid Agent** — Builds a full **Recency × Frequency** 9-grid and overlays **Monetary intensity**.
-3. **Strategy Agent** — Prioritizes all 9 segment actions and generates a practical action plan (Gemini-enhanced when configured).
+This project is part of a new **content + UI** series: practical business systems that are useful for operators and visually strong enough to hold attention.
 
-## Product Positioning
+---
 
-Segment Strategist is not a generic analytics dashboard. It is an AI-native decision support interface focused on:
+## Live App
 
-- fast ingestion (business context + file)
-- clear segmentation
-- explicit priority ranking
-- practical weekly/monthly execution moves
+**Try the app:**  
+https://segment-strategist-miso-master.vercel.app/
+
+---
+
+## Demo Video
+
+https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-demo-v2.1.mp4
+
+<video src="https://github.com/SY227/segment-strategist-miso/raw/main/public/segment-strategist-miso-demo-v2.1.mp4" controls width="100%"></video>
+
+---
+
+## What This Does
+
+Segment Strategist MISO helps operators, marketers, founders, and growth teams quickly understand customer segments through a visual, decision-ready interface.
+
+Instead of treating segmentation as a static table, the product frames segments as a living strategic map: different groups can be compared by value, behavior, priority, and recommended action.
+
+---
+
+## Why It Matters
+
+Customer segmentation is often either too analytical to act on, too generic to guide strategy, or visually weak and difficult to present.
+
+This prototype explores a better middle ground:
+
+**useful business content + polished visual interface + executive-ready output.**
+
+The goal is not only to analyze segments, but to make the insight easy to understand, share, and act on.
+
+---
+
+## Core Product Ideas
+
+- **Segment intelligence:** turn customer groups into strategic operating categories.
+- **Visual meaning:** make segment size, movement, and placement communicate business value.
+- **Executive readability:** design outputs that can support a strategy meeting, growth review, or product planning session.
+- **Operator-first workflow:** focus on what to do next, not just what the model found.
+- **UI as trust layer:** use polished visual design to make complex AI output easier to believe and use.
+
+---
+
+## Positioning
+
+This is not just a UI experiment.
+
+It is a business-facing prototype showing how AI-native systems can combine practical content, strong visual hierarchy, interactive product feel, and decision-ready business framing.
+
+In the broader series, this project represents the **customer intelligence / segmentation formation**.
+
+---
 
 ## Tech Stack
 
-- Next.js 16 (App Router)
+- Next.js
+- React
 - TypeScript
 - Tailwind CSS
-- PapaParse (CSV parsing)
-- read-excel-file (XLSX parsing)
-- xlsx (XLS compatibility parsing)
-- Lucide icons
-- Gemini 2.5 Flash-Lite API (server-side Route Handler integration)
+- Vercel deployment
 
-## Key Features
+---
 
-- Premium landing/app shell with Goldman Sachs-inspired deep navy + slate palette
-- Business context input + CSV/XLSX/XLS upload
-- **Prominent “Try Demo Case”** button with bundled realistic dataset
-- Agentic progress UI with sequential status states
-- Executive "Where to focus now" board (biggest upside, biggest risk, fastest win, weekly KPI)
-- Top-3 move cards with objective, reason, primary channel, urgency, and KPI
-- Data understanding + assumptions + caveats
-- Clickable 9-grid segmentation matrix
-- Segment detail cards with action, channels, KPI, offer intensity, and time horizon
-- 1→9 priority ranking with lightweight explainability (driver chips + confidence notes)
-- Campaign-ready play cards for immediate execution
-- Repeat-use layer via localStorage baseline + “Since last run” movement summary
-- Strategic action plan (this week / this month / channels / offers / experiments)
-- Gemini-backed strategy refinement with deterministic fallback when API key is unavailable
+## Local Setup
 
-## Gemini Data Analyst Layer
+Install dependencies:
 
-In addition to the strategy agent, the app includes a Gemini-powered dataset interpretation route:
+    npm install
 
-- `src/app/api/data-analyst/route.ts`
+Run locally:
 
-It enriches assumptions, limitations, and recommendations based on available columns and sample rows.
-If Gemini is unavailable, deterministic logic is still used so the app remains reliable.
+    npm run dev
 
-## Gemini Integration (2.5 Flash-Lite)
+Open:
 
-The Strategy Agent calls Gemini from a server route:
+    http://localhost:3000
 
-- `src/app/api/agent-strategy/route.ts`
+---
 
-Model defaults to:
+## Build
 
-- `gemini-2.5-flash-lite`
+    npm run build
 
-Set your API key in `.env.local`:
+---
 
-```bash
-GEMINI_API_KEY=your_key_here
-GEMINI_MODEL=gemini-2.5-flash-lite
-```
+## Project Status
 
-If no API key is set, the app still works end-to-end using deterministic strategy output.
+Prototype / portfolio build.
 
-## Demo Dataset
+This project is designed as a public proof-of-work artifact for AI-native business applications, UI systems, and operator-grade strategy tools.
 
-Bundled at:
+---
 
-- `public/demo/demo_customer_transactions.csv`
+## License
 
-This is a realistic generated transaction dataset (1,099 rows) with fields like:
-
-- `customer_id`
-- `order_id`
-- `order_date`
-- `revenue`
-- `channel`, `region`, `product_category`
-
-## Supported Upload Columns (Flexible)
-
-The parser infers common variants of:
-
-- customer identifier (e.g., `customer_id`, `client_id`, `email`)
-- order identifier (e.g., `order_id`, `transaction_id`)
-- order date (e.g., `order_date`, `purchase_date`)
-- revenue (e.g., `revenue`, `amount`, `total_spent`)
-- order count (e.g., `order_count`, `frequency`)
-
-If columns are missing, the app still runs with transparent assumptions and confidence adjustments.
-The parser is intentionally permissive: recommended columns are shown, but any tabular dataset is accepted and interpreted with best-effort fallbacks.
-
-## Architecture (High-level)
-
-- `src/lib/dataParser.ts`
-  - CSV/XLSX parsing
-  - schema inference
-  - confidence/caveat generation
-- `src/lib/segmentation.ts`
-  - aggregation + quantile bucketing
-  - 9-grid cell generation
-  - priority scoring + explainability drivers
-  - campaign-ready action play generation
-- `src/components/AgentProgress.tsx`
-  - productized 3-agent workflow state
-- `src/components/SegmentationMatrix.tsx`
-  - clickable 3x3 matrix UI
-- `src/app/page.tsx`
-  - full app flow + orchestration
-
-## Deployment
-
-Deployment-ready for Vercel as-is.
-
-## Notes
-
-- For production, pin/monitor dependency updates and apply your org’s security policy.
-
-## Local Run and Stress Test
-
-Development:
-
-```bash
-npm run dev
-```
-
-Open <http://localhost:3000>.
-
-Production preview:
-
-```bash
-npm run build
-npm run start -- --port 3002
-```
-
-Open <http://127.0.0.1:3002>.
-
-Stress demo against preview:
-
-```bash
-BASE_URL=http://127.0.0.1:3002 npm run stress:demo
-```
-
-The stress harness also accepts a `BASE_URL` override if you want to target a different local port.
-
+MIT License.
