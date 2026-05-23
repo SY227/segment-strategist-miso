@@ -1,10 +1,10 @@
 # Segment Strategist (Prototype)
 
-## Demo
+## Prototype
 
-![Segment Strategist Demo](public/segment-strategist-miso-demo.gif)
+![Segment Strategist Prototype](public/segment-strategist-miso-prototype.gif)
 
-▶ [Full demo video (MP4)](https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-demo-v2.1.mp4)
+▶ [Full prototype video (MP4)](https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-prototype-v2.1.mp4)
 
 Live app: https://segment-strategist-miso-master.vercel.app/
 
