@@ -1,18 +1,32 @@
 # Segment Strategist (Prototype)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=flat&logo=vercel&logoColor=white)](https://segment-strategist-miso-master.vercel.app/)
+[![Prototype Video](https://img.shields.io/badge/Prototype%20Video-MP4-red?style=flat)](https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-prototype-v2.1.mp4)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![MIT License](https://img.shields.io/badge/License-MIT-green?style=flat)
+
 ## Prototype
 
 ![Segment Strategist Prototype](public/segment-strategist-miso-prototype.gif)
 
 ▶ [Full prototype video (MP4)](https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-prototype-v2.1.mp4)
 
-Live app: https://segment-strategist-miso-master.vercel.app/
+**Live app:** https://segment-strategist-miso-master.vercel.app/
 
-Turn customer data into a beautiful, executive-readable segmentation system.
+Segment Strategist is an AI-native customer intelligence prototype that turns customer segments into a visual strategy map for operators, marketers, and growth teams.
 
-Segment Strategist is a polished AI-native customer intelligence prototype that transforms customer segmentation into useful strategy, visual structure, and action-ready business recommendations.
+This is the first piece in a **content + UI** series: practical business systems that combine useful professional content with polished, attention-holding interface design.
 
-This project is the first piece in a **content + UI** series: practical business systems that are useful for operators and visually strong enough to hold attention.
+## Features
+
+- 🧠 **Customer intelligence:** turns segment logic into strategy-ready insight.
+- 🗺️ **Living strategy map:** makes segment size, movement, and priority visually understandable.
+- 📊 **Executive-ready output:** designed for growth reviews, strategy meetings, and operator workflows.
+- 🎨 **Content + UI system:** combines useful business framing with a polished visual experience.
+- 🚀 **Live prototype:** deployed as a public proof-of-work artifact.
 
 ---
 
