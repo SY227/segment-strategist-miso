@@ -1,17 +1,18 @@
 # Segment Strategist (Prototype)
 
-**Turn customer data into a beautiful, executive-readable segmentation system.**
+Live app: https://segment-strategist-miso-master.vercel.app/
 
-<video src="https://github.com/SY227/segment-strategist-miso/raw/main/public/segment-strategist-miso-demo-v2.1.mp4" controls width="100%"></video>
+## Demo
 
-**Live App:**  
-https://segment-strategist-miso-master.vercel.app/
+[![Segment Strategist Demo](public/segment-strategist-miso-demo-poster.png)](https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-demo-v2.1.mp4)
 
----
+▶ [Full demo video (MP4)](https://github.com/SY227/segment-strategist-miso/blob/main/public/segment-strategist-miso-demo-v2.1.mp4)
+
+Turn customer data into a beautiful, executive-readable segmentation system.
 
 Segment Strategist is a polished AI-native customer intelligence prototype that transforms customer segmentation into useful strategy, visual structure, and action-ready business recommendations.
 
-This project is the first piece in a **content + UI** series: practical business systems that are useful for operators and visually strong enough to hold attention.
+This project is the first piece in a content + UI series: practical business systems that are useful for operators and visually strong enough to hold attention.
 
 ---
 
